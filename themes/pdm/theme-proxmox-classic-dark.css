@@ -1,0 +1,300 @@
+/*!Proxmox Classic Dark*/
+/*
+ * Proxmox Classic Dark for PDM
+ * Version: 0.17.0
+ * Author: Gennady-Shcherbinin
+ *
+ * Based on the original Proxmox VE Dark palette.
+ * Adapted for the PWT color system.
+ */
+
+:root {
+    /* Neutral palette */
+    --pwt-color-neutral-100: rgb(255, 255, 255) !important;
+    --pwt-color-neutral-99: rgb(242, 242, 242) !important;
+    --pwt-color-neutral-95: rgb(230, 230, 230) !important;
+    --pwt-color-neutral-90: rgb(217, 217, 217) !important;
+    --pwt-color-neutral-80: rgb(191, 191, 191) !important;
+    --pwt-color-neutral-70: rgb(170, 170, 170) !important;
+    --pwt-color-neutral-60: rgb(140, 140, 140) !important;
+    --pwt-color-neutral-50: rgb(102, 102, 102) !important;
+    --pwt-color-neutral-40: rgb(89, 89, 89) !important;
+    --pwt-color-neutral-30: rgb(64, 64, 64) !important;
+    --pwt-color-neutral-20: rgb(51, 51, 51) !important;
+    --pwt-color-neutral-15: rgb(34, 34, 34) !important;
+    --pwt-color-neutral-10: rgb(26, 26, 26) !important;
+    --pwt-color-neutral-5: rgb(13, 13, 13) !important;
+    --pwt-color-neutral-0: rgb(0, 0, 0) !important;
+
+    /* Neutral alternative palette */
+    --pwt-color-neutral-alt-100: rgb(255, 255, 255) !important;
+    --pwt-color-neutral-alt-95: rgb(230, 230, 230) !important;
+    --pwt-color-neutral-alt-90: rgb(217, 217, 217) !important;
+    --pwt-color-neutral-alt-80: rgb(191, 191, 191) !important;
+    --pwt-color-neutral-alt-70: rgb(170, 170, 170) !important;
+    --pwt-color-neutral-alt-60: rgb(140, 140, 140) !important;
+    --pwt-color-neutral-alt-50: rgb(102, 102, 102) !important;
+    --pwt-color-neutral-alt-40: rgb(89, 89, 89) !important;
+    --pwt-color-neutral-alt-30: rgb(64, 64, 64) !important;
+    --pwt-color-neutral-alt-20: rgb(51, 51, 51) !important;
+    --pwt-color-neutral-alt-15: rgb(34, 34, 34) !important;
+    --pwt-color-neutral-alt-10: rgb(26, 26, 26) !important;
+    --pwt-color-neutral-alt-5: rgb(13, 13, 13) !important;
+    --pwt-color-neutral-alt-0: rgb(0, 0, 0) !important;
+
+    /* Proxmox blue palette */
+    --pwt-color-primary-100: rgb(255, 255, 255) !important;
+    --pwt-color-primary-95: rgb(217, 239, 255) !important;
+    --pwt-color-primary-90: rgb(191, 229, 255) !important;
+    --pwt-color-primary-80: rgb(153, 213, 255) !important;
+    --pwt-color-primary-70: rgb(77, 181, 255) !important;
+    --pwt-color-primary-60: rgb(0, 120, 207) !important;
+    --pwt-color-primary-50: rgb(0, 96, 164) !important;
+    --pwt-color-primary-40: rgb(0, 74, 128) !important;
+    --pwt-color-primary-30: rgb(27, 56, 76) !important;
+    --pwt-color-primary-20: rgb(18, 57, 84) !important;
+    --pwt-color-primary-10: rgb(9, 36, 56) !important;
+    --pwt-color-primary-0: rgb(0, 0, 0) !important;
+}
+
+/* Semantic colors */
+
+:root,
+:root.pwt-dark-mode {
+    color-scheme: dark;
+
+    --pwt-color-background: rgb(26, 26, 26) !important;
+
+    --pwt-color-surface: rgb(34, 34, 34) !important;
+    --pwt-color-on-surface: rgb(242, 242, 242) !important;
+
+    --pwt-color-surface-container: rgb(51, 51, 51) !important;
+    --pwt-color-on-surface-container: rgb(242, 242, 242) !important;
+
+    --pwt-color-dark-surface: rgb(26, 26, 26) !important;
+    --pwt-color-on-dark-surface: rgb(242, 242, 242) !important;
+
+    --pwt-color-dark-surface-container: rgb(34, 34, 34) !important;
+    --pwt-color-on-dark-surface-container: rgb(242, 242, 242) !important;
+
+    --pwt-color-neutral: rgb(34, 34, 34) !important;
+    --pwt-color-on-neutral: rgb(242, 242, 242) !important;
+
+    --pwt-color-neutral-container: rgb(51, 51, 51) !important;
+    --pwt-color-on-neutral-container: rgb(242, 242, 242) !important;
+
+    --pwt-color-neutral-alt: rgb(51, 51, 51) !important;
+    --pwt-color-on-neutral-alt: rgb(230, 230, 230) !important;
+
+    --pwt-color-neutral-alt-container: rgb(64, 64, 64) !important;
+    --pwt-color-on-neutral-alt-container: rgb(242, 242, 242) !important;
+
+    --pwt-color-primary: rgb(77, 181, 255) !important;
+    --pwt-color-on-primary: rgb(26, 26, 26) !important;
+
+    --pwt-color-primary-container: rgb(0, 96, 164) !important;
+    --pwt-color-on-primary-container: rgb(242, 242, 242) !important;
+
+    --pwt-color-secondary: rgb(170, 170, 170) !important;
+    --pwt-color-on-secondary: rgb(26, 26, 26) !important;
+
+    --pwt-color-secondary-container: rgb(64, 64, 64) !important;
+    --pwt-color-on-secondary-container: rgb(242, 242, 242) !important;
+
+    --pwt-color-border: rgb(64, 64, 64) !important;
+    --pwt-color-shadow: rgb(0, 0, 0) !important;
+
+    --pwt-color-inverse-surface: rgb(230, 230, 230) !important;
+    --pwt-color-on-inverse-surface: rgb(26, 26, 26) !important;
+
+    background-color: #1a1a1a !important;
+    color: #f2f2f2 !important;
+}
+
+/* Main background */
+
+body {
+    background-color: #1a1a1a !important;
+    color: #f2f2f2 !important;
+}
+
+/* Proxmox-style panel headers */
+
+.pwt-panel-header {
+    background-color: #333333 !important;
+    color: #4db5ff !important;
+}
+
+/* Input fields */
+
+.pwt-input,
+.pwt-textarea {
+    background-color: #333333 !important;
+    border-color: #595959 !important;
+    color: #f2f2f2 !important;
+}
+
+.pwt-input:focus-within {
+    border-color: #0078cf !important;
+    box-shadow: 0 0 0 1px #0078cf !important;
+}
+
+/* Classic Proxmox status colors */
+
+:root,
+:root.pwt-dark-mode {
+    --pwt-color-error: rgb(255, 77, 77) !important;
+    --pwt-color-on-error: rgb(26, 26, 26) !important;
+    --pwt-color-error-container: rgb(82, 20, 20) !important;
+    --pwt-color-on-error-container: rgb(255, 122, 122) !important;
+
+    --pwt-color-success: rgb(111, 207, 111) !important;
+    --pwt-color-on-success: rgb(26, 26, 26) !important;
+
+    --pwt-color-warning: rgb(255, 174, 11) !important;
+    --pwt-color-on-warning: rgb(26, 26, 26) !important;
+}
+
+/* Resource gauge background */
+
+svg circle[stroke="var(--pwt-color-surface)"] {
+    stroke: #404040 !important;
+}
+
+/* Classic Proxmox panel geometry */
+
+:root .pwt-panel {
+    border-radius: 0 !important;
+    box-shadow: inset 0 0 0 1px #404040 !important;
+}
+
+:root .pwt-panel-header {
+    border-radius: 0 !important;
+}
+
+:root .pwt-card {
+    border-radius: 0 !important;
+}
+
+/* Unified sidebar background */
+
+:root .pwt-nav-menu {
+    background-color: #222222 !important;
+}
+
+/* Classic sidebar geometry */
+
+:root {
+    --pwt-nav-link-corner-shape: 0px !important;
+    --pwt-nav-pills-corner-shape: 0px !important;
+}
+
+:root .pwt-nav-menu,
+:root .pwt-nav-link {
+    border-radius: 0 !important;
+}
+
+/* Classic Proxmox header */
+
+:root [role="banner"] {
+    background-color: #1a1a1a !important;
+    border-bottom: 1px solid #404040 !important;
+    padding: 2px 6px !important;
+    min-height: 40px !important;
+}
+
+/* Proxmox logo */
+
+:root [role="banner"] img[alt="Proxmox logo"] {
+    height: 36px !important;
+    width: auto !important;
+    filter: none !important;
+}
+
+/* Product name and version */
+
+:root [role="banner"] > .pwt-font-title-medium {
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    color: #f2f2f2 !important;
+}
+
+/* Search field */
+
+:root [role="banner"] .pwt-input {
+    background-color: #333333 !important;
+    border-radius: 0 !important;
+    border-color: #404040 !important;
+}
+
+:root [role="banner"] .pwt-input input {
+    background-color: #333333 !important;
+    color: #f2f2f2 !important;
+}
+
+:root [role="banner"] > :has(input[placeholder^="Search"]) {
+    max-width: 600px !important;
+}
+
+/* Header buttons */
+
+:root [role="banner"] .pwt-button {
+    border-radius: 2px !important;
+    box-shadow: none !important;
+}
+
+/* Classic compact sidebar spacing */
+
+:root .pwt-nav-menu .pwt-nav-link {
+    min-height: 22px !important;
+    line-height: 20px !important;
+    padding-top: 1px !important;
+    padding-bottom: 1px !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+:root .pwt-nav-menu .pwt-nav-menu-icon,
+:root .pwt-nav-menu .pwt-nav-menu-item-arrow {
+    line-height: 20px !important;
+}
+
+/* Sidebar outer spacing */
+
+:root .pwt-nav-menu {
+    padding: 4px !important;
+    box-sizing: border-box !important;
+}
+
+/* Classic panel typography */
+
+:root .pwt-panel-header-text {
+    font-size: 17px !important;
+    line-height: 22px !important;
+    font-weight: 400 !important;
+}
+
+/* Classic hover highlight */
+
+:root .pwt-nav-menu .pwt-nav-link:not(.active):hover {
+    background-color: #595959 !important;
+}
+
+:root .pwt-datatable-content.table-hover tr:hover:not(.selected) {
+    background-color: #595959 !important;
+}
+
+/* Compact dashboard status row */
+
+:root .pwt-content-spacer-colors.pwt-default-colors:has(.fa-refresh):has(.fa-cogs) {
+    padding-top: 4px !important;
+    padding-bottom: 4px !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+/* Full contrast table headers */
+
+:root .pwt-datatable-header-content {
+    opacity: 1 !important;
+}

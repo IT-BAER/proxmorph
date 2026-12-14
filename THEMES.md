@@ -447,6 +447,28 @@ All themes are also available for Proxmox Datacenter Manager 1.x.
 
 ---
 
+### PDM — Proxmox Classic Dark
+
+Theme by [@Gennady-Shcherbinin](https://github.com/Gennady-Shcherbinin).
+
+Inspired by the native Proxmox VE dark theme, bringing the
+classic Proxmox visual style to Datacenter Manager.
+
+- Neutral dark gray backgrounds with classic blue accents
+- High-contrast panel titles and status indicators
+- Rectangular panels and navigation elements
+- Compact sidebar spacing
+- Classic Proxmox header styling
+- Improved resource gauge and table header contrast
+
+Tested on PDM 1.2.1 with Dark mode and Compact density.
+
+![PDM Proxmox Classic Dark Theme](screenshots/pdm-proxmox-classic-dark.png)
+
+> Screenshot from a live homelab with identifying details redacted.
+
+---
+
 ## Contributing Themes
 
 Want to add your own theme? See the [Creating Themes](README.md#-creating-themes) section in the README.
