@@ -5,6 +5,12 @@ All notable changes to ProxMorph will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- **Proxmox Classic Dark theme (PDM).** A PDM theme in the style of the native Proxmox VE dark theme: neutral gray surfaces, Proxmox blue accents, square panels and a compact sidebar. The header and logo stay dark and readable in PDM light mode too. Theme by [@Gennady-Shcherbinin](https://github.com/Gennady-Shcherbinin) ([#63](https://github.com/IT-BAER/proxmorph/pull/63)).
+
 ## [2.9.1] - 2026-11-16
 
 ### Added

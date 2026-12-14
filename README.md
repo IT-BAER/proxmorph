@@ -21,7 +21,7 @@ Comparison between default Proxmox Dark theme and UniFi theme:
 
 ## 🎨 Themes
 
-**24 themes** across 10 collections on PVE, PBS and PDM. Featured themes below. [**View Full Gallery →**](THEMES.md)
+**25 themes** across 11 collections on PVE, PBS and PDM. Featured themes below. [**View Full Gallery →**](THEMES.md)
 
 <table>
   <tr>
@@ -69,6 +69,7 @@ Comparison between default Proxmox Dark theme and UniFi theme:
 | GitHub Dark | Single theme |
 | Blue Slate | Single theme |
 | ESXi Light (by [@rufftruffles](https://github.com/rufftruffles)) | Single theme (PVE and PBS with bundled Clarity City fonts; PDM palette only) |
+| Proxmox Classic Dark (by [@Gennady-Shcherbinin](https://github.com/Gennady-Shcherbinin)) | Single theme (PDM only) |
 
 </details>
 

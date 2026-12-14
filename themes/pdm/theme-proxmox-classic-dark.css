@@ -1,7 +1,7 @@
 /*!Proxmox Classic Dark*/
 /*
- * Proxmox Classic Dark for PDM
- * Version: 0.17.0
+ * ProxMorph PDM Theme: Proxmox Classic Dark
+ * Version: 1.0.0
  * Author: Gennady-Shcherbinin
  *
  * Based on the original Proxmox VE Dark palette.
@@ -209,6 +209,11 @@ svg circle[stroke="var(--pwt-color-surface)"] {
     height: 36px !important;
     width: auto !important;
     filter: none !important;
+}
+
+/* The header stays dark in light mode, where PDM shows the dark-text logo */
+:root [role="banner"] img[src*="proxmox_logo.svg"] {
+    content: url("/images/proxmox_logo_white.svg") !important;
 }
 
 /* Product name and version */
